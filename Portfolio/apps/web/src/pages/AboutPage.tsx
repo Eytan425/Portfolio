@@ -14,15 +14,15 @@ export default function AboutPage() {
 
         <div className="about-page-content">
           <p>
-            I’m a software engineering student focused on building systems that are not just functional, but scalable and well-designed. I work across the stack, combining clean frontend experiences with solid backend architecture.
+            I’m a software engineering student focused on building systems that are not just functional, but scalable and well-designed. I build backend systems, and I care about how they behave under load, not just whether they run.
           </p>
 
           <p>
-            My main toolkit includes JavaScript, React, Node.js, and modern databases like MongoDB and Firebase. I also work with Python and am expanding into AI and infrastructure, with a focus on understanding how systems operate at a deeper level.
+            My main toolkit is C++ and Python, with a focus on systems programming and backend infrastructure. I’m expanding into AI and infrastructure, with a focus on understanding how systems operate at a deeper level.
           </p>
 
           <p>
-            I build projects with intent—developer tools, algorithm visualizers, and full-stack applications with authentication and persistent data. I care about writing code that is efficient, maintainable, and structured for growth.
+            I build projects with intent—most recently a production-grade key-value store in C++ from scratch, covering TCP networking, concurrency, and persistence. I care about writing code that is efficient, maintainable, and structured for growth.
           </p>
 
           <p>

@@ -5,24 +5,21 @@ export default function TechStack() {
     <section className="tech-stack">
       <h2>Tech Stack</h2>
       <p className="tech-stack-intro">
-        Here are the tools I use to build and ship full-stack web apps.
+        Here are the tools I use to build backend systems and infrastructure.
       </p>
 
       <ul className="tech-stack-groups">
         <li>
-            <strong>Languages:</strong> Python, C, C#, C++
+            <strong>Languages:</strong> Python, C, C++
         </li>
         <li>
-          <strong>Frontend:</strong> React, TypeScript, Vite, React Router
+          <strong>Backend:</strong> POSIX sockets, multithreading, TCP/IP
         </li>
         <li>
-          <strong>Backend:</strong> Node.js, Express, TypeScript
+          <strong>Database:</strong> PostgreSQL
         </li>
         <li>
-          <strong>Database:</strong> PostgreSQL, MongoDB
-        </li>
-        <li>
-          <strong>DevOps:</strong> Docker
+          <strong>DevOps:</strong> Docker, Linux/CLI
         </li>
         <li>
           <strong>Tooling:</strong> Git, GitHub
@@ -31,7 +28,7 @@ export default function TechStack() {
       </ul>
 
       <p className="tech-stack-learning">
-        <strong>Learning next:</strong> PostgreSQL, Docker
+        <strong>Learning next:</strong> FastAPI, distributed systems
       </p>
     </section>
   )
