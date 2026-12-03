@@ -27,9 +27,9 @@ export default function TechStack() {
 
       </ul>
 
-      <p className="tech-stack-learning">
+      {/* <p className="tech-stack-learning">
         <strong>Learning next:</strong> FastAPI, distributed systems
-      </p>
+      </p> */}
     </section>
   )
 }

@@ -26,6 +26,18 @@ export default function ContactMe() {
             github.com/Eytan425
           </a>
         </li>
+
+        <li>
+          <strong>My LinkedIn → </strong>
+          <a
+            href="https://www.linkedin.com/in/eytan-benittah-9127b7336/"
+            target="_blank"
+            rel="noreferrer"
+            aria-label="Eytan's LinkedIn profile (opens in a new tab)"
+          >
+            linkedin.com/in/eytan-benittah
+          </a>
+        </li>
       </ul>
 
       <Link to="/contact" className="contact-link">
