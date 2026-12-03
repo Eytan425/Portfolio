@@ -13,6 +13,12 @@ const projects = [
         "description": "A Redis-like key-value store built in C++ from scratch — TCP server, multithreading, TTL expiry, AOF persistence, and Docker.",
         "tags": ["C++", "TCP/IP", "Multithreading", "Docker", "Python"],
         "github": "https://github.com/Eytan425/mykv"
+    },
+    {
+        "title": "LLM Gateway",
+        "description": "AI-assisted FastAPI gateway in front of an LLM — dynamic batching, rate limiting, caching, and backpressure. Batching raised throughput ~29 → ~200 req/s in a simulated-backend benchmark.",
+        "tags": ["Python", "FastAPI", "asyncio", "Docker"],
+        "github": "https://github.com/Eytan425/llm-gateway"
     }
 ]
 
@@ -23,13 +29,14 @@ export default function FeaturedProjects() {
             <div className="home-projects-grid">
                 {projects.map((project) => (
                     <div key={project.title} className="home-project-card">
-                        <h3>{project.title}</h3>                        <p>{project.description}</p>
+                        <h3>{project.title}</h3>
+                        <p>{project.description}</p>
                         <div className="home-project-tags">
                             {project.tags.map((tag) => (
                                 <span key={tag} className="home-tag">{tag}</span>
                             ))}
                         </div>
-                        <a href={project.github} className="home-github-link" target = "_blank" rel="noopener noreferrer">View on GitHub →</a>
+                        <a href={project.github} className="home-github-link" target="_blank" rel="noopener noreferrer">View on GitHub →</a>
                     </div>
                 ))}
             </div>
