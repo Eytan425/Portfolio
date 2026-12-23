@@ -1,0 +1,47 @@
+name: Deploy site
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "Portfolio/apps/web/**"
+      - "CNAME"
+      - ".github/workflows/deploy.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: deploy-site
+
+jobs:
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: Portfolio/apps/web/package-lock.json
+      - name: Build
+        working-directory: Portfolio/apps/web
+        run: |
+          npm ci
+          npm run build
+      - name: Publish to gh-pages
+        run: |
+          git fetch --depth=1 origin gh-pages
+          git worktree add --detach "$RUNNER_TEMP/site" FETCH_HEAD
+          cd "$RUNNER_TEMP/site"
+          git rm -rq .
+          cp -R "$GITHUB_WORKSPACE/Portfolio/apps/web/dist/." .
+          cp "$GITHUB_WORKSPACE/CNAME" CNAME
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f -A
+          git commit --allow-empty -m "Deploy $GITHUB_SHA"
+          git push origin HEAD:gh-pages
