@@ -6,7 +6,7 @@ const projects = [
         title: "Portfolio",
         description: "My personal developer portfolio showcasing projects, skills, and contact info — built and deployed as a single-page app.",
         tags: ["React", "TypeScript", "Vite"],
-        github: "https://github.com/Eytan425/AI-Engineering-Path/tree/main/Portfolio/apps/web"
+        github: "https://github.com/Eytan425/Portfolio"
     },
     {
         title: "MyKV",
